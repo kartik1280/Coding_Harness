@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Build Your Own Coding Harness
 
 In this project you will build your own coding assistant that runs in the terminal, similar to
@@ -153,3 +154,6 @@ tests/
   mock_server.py         the fake model server
   framework.py           test runner internals
 ```
+=======
+# Coding_Harness
+>>>>>>> origin/main
